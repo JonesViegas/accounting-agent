@@ -49,6 +49,9 @@ cp .env.example .env                 # Windows: copy .env.example .env
 # edite o .env: defina LLM_MODEL e a chave de API do seu provedor
 ```
 
+Por padrão o `.env.example` usa o Gemini (`google_genai:gemini-3.1-flash-lite`), que funciona com uma
+chave gratuita do Google AI Studio em `GOOGLE_API_KEY`.
+
 O modelo é escolhido em `LLM_MODEL`, no formato `provedor:modelo` (ex.: `openai:...`,
 `anthropic:...`, `google_genai:...`, `groq:...`). Se o provedor não for OpenAI, instale o pacote
 correspondente (`langchain-anthropic`, `langchain-google-genai`, `langchain-groq`...).
@@ -62,7 +65,7 @@ python -m accounting_agent --texto "Pagamento de fornecedor no valor de R$ 300,0
 ```
 
 Cada execução imprime o log passo a passo e o salva em `logs/execucao_<data>_<hora>.log`
-(a evidência de execução). Os lançamentos aceitos vão para `saida/livro_diario.json`.
+(a evidência de execução; as da entrega estão em `docs/evidencias/`). Os lançamentos aceitos vão para `saida/livro_diario.json`.
 
 ### Demonstrando o tratamento de falhas
 
