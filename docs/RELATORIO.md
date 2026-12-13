@@ -3,7 +3,7 @@
 ## 1. Identificação
 
 - **Nome:** Jones Carlos Viegas
-- **E-mail de inscrição:** [PREENCHER]
+- **E-mail de inscrição:** [jonestga.ifmt@gmail.com]
 - **Repositório:** https://github.com/JonesViegas/accounting-agent
 - **Commit/tag entregue:** tag `v0.4`
 - **LLM utilizado:** `google_genai:gemini-3.1-flash-lite` (Google AI Studio), via LangChain `init_chat_model`, temperatura 0
